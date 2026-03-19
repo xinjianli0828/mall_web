@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ant-btn-primary {
+  background-color: #FF4D6F;
+}
+
+.ant-btn-primary:hover {
+  background-color: #FF4D6F !important;
+  opacity: 0.9;
+}
+
+.ant-input:focus,
+.ant-input-affix-wrapper:focus {
+  border-color: #FF4D6F;
+  box-shadow: 0 0 0 2px rgba(255, 77, 111, 0.2);
+}
+
+.ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #FF4D6F;
+}
+
+.ant-tabs-ink-bar {
+  background-color: #FF4D6F;
+}
